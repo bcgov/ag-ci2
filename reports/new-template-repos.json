@@ -1,0 +1,14 @@
+{
+  "template": "bcgov-c/ministry-gitops-jag-template",
+  "orgs": [
+    "bcgov-c"
+  ],
+  "branches": [
+    "main",
+    "test",
+    "develop"
+  ],
+  "newWithinHours": 2,
+  "cutoff": "2026-02-14T18:40:49.293Z",
+  "repos": []
+}

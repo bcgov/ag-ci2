@@ -1,0 +1,453 @@
+{
+  "generatedAt": "2026-02-14T19:53:05.851Z",
+  "template": "bcgov-c/ministry-gitops-jag-template",
+  "owners": [
+    "bcgov-c"
+  ],
+  "reportMode": "template-only",
+  "autoFix": true,
+  "fixCodeowners": true,
+  "fixDependabot": true,
+  "branchesChecked": [
+    "main",
+    "test",
+    "develop"
+  ],
+  "newWithinHours": 2,
+  "reposScanned": 92,
+  "templateRepos": 5,
+  "templateReposNewInWindow": 0,
+  "repos": [
+    {
+      "full_name": "bcgov-c/tenant-gitops-ca61f6",
+      "url": "https://github.com/bcgov-c/tenant-gitops-ca61f6",
+      "created_at": "2024-09-09T18:45:15Z",
+      "from_template": true,
+      "default_branch": "main",
+      "checks": {
+        "codeowners": {
+          "status": "missing"
+        },
+        "dependabot": {
+          "status": "missing"
+        },
+        "actions": {
+          "status": "reported",
+          "workflows": [
+            {
+              "path": ".github/workflows/policy-enforcement.yaml",
+              "totalUses": 2,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            },
+            {
+              "path": ".github/workflows/poll-dev-image.yaml",
+              "totalUses": 1,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            },
+            {
+              "path": ".github/workflows/poll-main-image.yaml",
+              "totalUses": 3,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            }
+          ],
+          "totalUses": 6,
+          "pinned": 0,
+          "pinnedPct": 0,
+          "hasPullRequestTarget": false,
+          "checkoutPersistFalse": false,
+          "hasPermissionsBlock": false
+        },
+        "security": {
+          "status": "reported",
+          "securityPolicy": "missing",
+          "vulnerabilityAlerts": true,
+          "automatedSecurityFixes": true,
+          "securityAndAnalysis": {
+            "status": "reported",
+            "advancedSecurity": true,
+            "secretScanning": true,
+            "secretScanningPushProtection": true,
+            "dependabotSecurityUpdates": false
+          }
+        },
+        "branchProtection": {
+          "status": "unknown",
+          "branches": {
+            "main": {
+              "exists": true,
+              "status": "protected",
+              "strict": null,
+              "contexts": [],
+              "approvals": null,
+              "codeowners": null,
+              "enforceAdmins": true,
+              "linearHistory": false,
+              "conversationResolution": false,
+              "allowForcePushes": false,
+              "allowDeletions": false
+            },
+            "test": {
+              "exists": true,
+              "status": "unprotected"
+            },
+            "develop": {
+              "exists": true,
+              "status": "unprotected"
+            }
+          }
+        }
+      },
+      "autofix": {
+        "attempted": true,
+        "prUrl": "https://github.com/bcgov-c/tenant-gitops-ca61f6/pull/19",
+        "reason": null,
+        "fixes": [
+          "CODEOWNERS",
+          "dependabot.yml"
+        ],
+        "reused": false
+      }
+    },
+    {
+      "full_name": "bcgov-c/tenant-gitops-dead5e",
+      "url": "https://github.com/bcgov-c/tenant-gitops-dead5e",
+      "created_at": "2024-08-07T19:24:25Z",
+      "from_template": true,
+      "default_branch": "main",
+      "checks": {
+        "codeowners": {
+          "status": "missing"
+        },
+        "dependabot": {
+          "status": "missing"
+        },
+        "actions": {
+          "status": "reported",
+          "workflows": [
+            {
+              "path": ".github/workflows/policy-enforcement.yaml",
+              "totalUses": 2,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            }
+          ],
+          "totalUses": 2,
+          "pinned": 0,
+          "pinnedPct": 0,
+          "hasPullRequestTarget": false,
+          "checkoutPersistFalse": false,
+          "hasPermissionsBlock": false
+        },
+        "security": {
+          "status": "reported",
+          "securityPolicy": "missing",
+          "vulnerabilityAlerts": true,
+          "automatedSecurityFixes": true,
+          "securityAndAnalysis": {
+            "status": "reported",
+            "advancedSecurity": true,
+            "secretScanning": true,
+            "secretScanningPushProtection": true,
+            "dependabotSecurityUpdates": false
+          }
+        },
+        "branchProtection": {
+          "status": "unknown",
+          "branches": {
+            "main": {
+              "exists": true,
+              "status": "protected",
+              "strict": null,
+              "contexts": [],
+              "approvals": null,
+              "codeowners": null,
+              "enforceAdmins": true,
+              "linearHistory": false,
+              "conversationResolution": false,
+              "allowForcePushes": false,
+              "allowDeletions": false
+            },
+            "test": {
+              "exists": true,
+              "status": "unprotected"
+            },
+            "develop": {
+              "exists": true,
+              "status": "unprotected"
+            }
+          }
+        }
+      },
+      "autofix": {
+        "attempted": true,
+        "prUrl": "https://github.com/bcgov-c/tenant-gitops-dead5e/pull/99",
+        "reason": null,
+        "fixes": [
+          "CODEOWNERS",
+          "dependabot.yml"
+        ],
+        "reused": false
+      }
+    },
+    {
+      "full_name": "bcgov-c/tenant-gitops-e468b1",
+      "url": "https://github.com/bcgov-c/tenant-gitops-e468b1",
+      "created_at": "2024-07-25T17:58:09Z",
+      "from_template": true,
+      "default_branch": "main",
+      "checks": {
+        "codeowners": {
+          "status": "missing"
+        },
+        "dependabot": {
+          "status": "missing"
+        },
+        "actions": {
+          "status": "reported",
+          "workflows": [
+            {
+              "path": ".github/workflows/policy-enforcement.yaml",
+              "totalUses": 2,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            }
+          ],
+          "totalUses": 2,
+          "pinned": 0,
+          "pinnedPct": 0,
+          "hasPullRequestTarget": false,
+          "checkoutPersistFalse": false,
+          "hasPermissionsBlock": false
+        },
+        "security": {
+          "status": "reported",
+          "securityPolicy": "missing",
+          "vulnerabilityAlerts": true,
+          "automatedSecurityFixes": true,
+          "securityAndAnalysis": {
+            "status": "reported",
+            "advancedSecurity": true,
+            "secretScanning": true,
+            "secretScanningPushProtection": true,
+            "dependabotSecurityUpdates": false
+          }
+        },
+        "branchProtection": {
+          "status": "unknown",
+          "branches": {
+            "main": {
+              "exists": true,
+              "status": "protected",
+              "strict": null,
+              "contexts": [],
+              "approvals": null,
+              "codeowners": null,
+              "enforceAdmins": true,
+              "linearHistory": false,
+              "conversationResolution": false,
+              "allowForcePushes": false,
+              "allowDeletions": false
+            },
+            "test": {
+              "exists": true,
+              "status": "unprotected"
+            },
+            "develop": {
+              "exists": true,
+              "status": "unprotected"
+            }
+          }
+        }
+      },
+      "autofix": {
+        "attempted": true,
+        "prUrl": "https://github.com/bcgov-c/tenant-gitops-e468b1/pull/1",
+        "reason": null,
+        "fixes": [
+          "CODEOWNERS",
+          "dependabot.yml"
+        ],
+        "reused": false
+      }
+    },
+    {
+      "full_name": "bcgov-c/tenant-gitops-e4161f",
+      "url": "https://github.com/bcgov-c/tenant-gitops-e4161f",
+      "created_at": "2024-07-18T22:52:07Z",
+      "from_template": true,
+      "default_branch": "main",
+      "checks": {
+        "codeowners": {
+          "status": "missing"
+        },
+        "dependabot": {
+          "status": "missing"
+        },
+        "actions": {
+          "status": "reported",
+          "workflows": [
+            {
+              "path": ".github/workflows/policy-enforcement.yaml",
+              "totalUses": 2,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            }
+          ],
+          "totalUses": 2,
+          "pinned": 0,
+          "pinnedPct": 0,
+          "hasPullRequestTarget": false,
+          "checkoutPersistFalse": false,
+          "hasPermissionsBlock": false
+        },
+        "security": {
+          "status": "reported",
+          "securityPolicy": "missing",
+          "vulnerabilityAlerts": true,
+          "automatedSecurityFixes": true,
+          "securityAndAnalysis": {
+            "status": "reported",
+            "advancedSecurity": true,
+            "secretScanning": true,
+            "secretScanningPushProtection": true,
+            "dependabotSecurityUpdates": false
+          }
+        },
+        "branchProtection": {
+          "status": "unknown",
+          "branches": {
+            "main": {
+              "exists": true,
+              "status": "unprotected"
+            },
+            "test": {
+              "exists": true,
+              "status": "unprotected"
+            },
+            "develop": {
+              "exists": true,
+              "status": "unprotected"
+            }
+          }
+        }
+      },
+      "autofix": {
+        "attempted": true,
+        "prUrl": "https://github.com/bcgov-c/tenant-gitops-e4161f/pull/3",
+        "reason": null,
+        "fixes": [
+          "CODEOWNERS",
+          "dependabot.yml"
+        ],
+        "reused": false
+      }
+    },
+    {
+      "full_name": "bcgov-c/tenant-gitops-bfc5f3",
+      "url": "https://github.com/bcgov-c/tenant-gitops-bfc5f3",
+      "created_at": "2024-05-01T18:54:18Z",
+      "from_template": true,
+      "default_branch": "develop",
+      "checks": {
+        "codeowners": {
+          "status": "missing"
+        },
+        "dependabot": {
+          "status": "missing"
+        },
+        "actions": {
+          "status": "reported",
+          "workflows": [
+            {
+              "path": ".github/workflows/policy-enforcement.yaml",
+              "totalUses": 2,
+              "pinned": 0,
+              "pinnedPct": 0,
+              "hasPullRequestTarget": false,
+              "checkoutPersistFalse": false,
+              "hasPermissionsBlock": false
+            }
+          ],
+          "totalUses": 2,
+          "pinned": 0,
+          "pinnedPct": 0,
+          "hasPullRequestTarget": false,
+          "checkoutPersistFalse": false,
+          "hasPermissionsBlock": false
+        },
+        "security": {
+          "status": "reported",
+          "securityPolicy": "missing",
+          "vulnerabilityAlerts": true,
+          "automatedSecurityFixes": true,
+          "securityAndAnalysis": {
+            "status": "reported",
+            "advancedSecurity": true,
+            "secretScanning": true,
+            "secretScanningPushProtection": true,
+            "dependabotSecurityUpdates": false
+          }
+        },
+        "branchProtection": {
+          "status": "unknown",
+          "branches": {
+            "main": {
+              "exists": true,
+              "status": "protected",
+              "strict": true,
+              "contexts": [
+                "policy-check"
+              ],
+              "approvals": 1,
+              "codeowners": false,
+              "enforceAdmins": false,
+              "linearHistory": false,
+              "conversationResolution": true,
+              "allowForcePushes": false,
+              "allowDeletions": false
+            },
+            "test": {
+              "exists": true,
+              "status": "unprotected"
+            },
+            "develop": {
+              "exists": true,
+              "status": "unprotected"
+            }
+          }
+        }
+      },
+      "autofix": {
+        "attempted": true,
+        "prUrl": "https://github.com/bcgov-c/tenant-gitops-bfc5f3/pull/24",
+        "reason": null,
+        "fixes": [
+          "CODEOWNERS",
+          "dependabot.yml"
+        ],
+        "reused": false
+      }
+    }
+  ]
+}
